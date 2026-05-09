@@ -129,3 +129,23 @@ Rheumatic Diseases* 2025**
 The verify subset contains **6,797 paired cells** across six cell types —
 `PT_VCAM1`, `PT_S1_RALYL`, `MyoFIB`, `Mac_M2`, `Mac_ITGAX`, `CD8T` —
 spanning lupus and healthy controls.
+
+---
+
+## Paper decomposition
+
+This direction naturally separates into one method paper plus one application paper.
+
+### Method paper
+
+**ATAC-aware 5-link cell–cell communication with latent target rescue.**
+
+Couples the sender-side `sender_TF → sender_ligand` arm, the receiver-side `receiver_TF → receiver_target` arm, and the chromatin-supported latent-target rescue step into one indivisible methodological unit. Partitioning these pieces yields papers that don't stand on their own — the two ATAC arms and the existing NicheNet ligand–receptor scaffold define each other.
+
+**Research lineages followed**: NicheNet (Browaeys et al., 2020); SCENIC+ (Bravo González-Blas et al., 2023); FigR / DORC (Kartha et al., 2022); CellOracle (Kamimoto et al., 2023); LIANA+ (Dimitrov et al., 2024); chromatin potential and lineage priming (Ma et al., *Cell* 2020).
+
+### Application paper
+
+End-to-end demonstration on the lupus nephritis multiome dataset described above, surfacing disease-specific TF-resolved CCC chains and their mechanistic implications. Targets a clinical / mechanistic journal.
+
+**Research lineages followed**: lupus nephritis pathology (Anders, Mohan); IFN signalling and tubular injury; PT_VCAM1 biology in kidney disease.
